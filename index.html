@@ -768,12 +768,14 @@
 
                 <p>
 
-                    The current development build supports
-                    authenticated security event ingestion,
-                    organization-scoped event storage,
-                    event retrieval, and a connected graphical
-                    event explorer using synthetic laboratory
-                    data.
+                    The current development build supports authenticated
+                    security event ingestion, event normalization,
+                    original-record preservation, native threat
+                    detection, alert triage, and incident management.
+
+                    These capabilities are connected to a native
+                    Windows desktop application and validated using
+                    synthetic laboratory security data.
 
                 </p>
 
@@ -800,7 +802,7 @@
                     <h3>Development snapshot</h3>
 
                     <p class="muted">
-                        Last updated November 28, 2026.
+                        Last updated November 29, 2026.
                         Metrics reflect the current local
                         development milestone.
                     </p>
@@ -808,30 +810,30 @@
                     <div class="metric-grid">
 
                         <div class="metric">
-                            <span class="metric-value">138</span>
+                            <span class="metric-value">293</span>
                             <span class="metric-label">
                                 Passing automated tests
                             </span>
                         </div>
 
                         <div class="metric">
-                            <span class="metric-value">10</span>
+                            <span class="metric-value">27</span>
                             <span class="metric-label">
                                 Implemented API operations
                             </span>
                         </div>
 
                         <div class="metric">
-                            <span class="metric-value">6</span>
+                            <span class="metric-value">10</span>
                             <span class="metric-label">
                                 Database migrations
                             </span>
                         </div>
 
                         <div class="metric">
-                            <span class="metric-value">8</span>
+                            <span class="metric-value">10/16</span>
                             <span class="metric-label">
-                                Merged pull requests
+                                Completed development milestones
                             </span>
                         </div>
 
@@ -868,339 +870,69 @@
                 </div>
 
 
-                <!-- CURRENT APPLICATION SCREENSHOTS -->
+
+                <!-- UNIT 9 PORTFOLIO UPDATE -->
 
                 <div class="subsection">
 
-                    <p class="eyebrow">
-                        November 28, 2026
-                    </p>
-
-                    <h3>Desktop application showcase</h3>
+                    <h3>Operational development snapshot</h3>
 
                     <p>
-
-                        These screenshots show the actual
-                        Nexus desktop application running in
-                        its local development environment.
-
-                        They are not conceptual mockups.
-
+                        The current laboratory environment demonstrates
+                        a connected security operations workflow,
+                        from event ingestion through incident
+                        investigation.
                     </p>
 
-                    <p class="muted">
-
-                        All displayed security events are
-                        synthetic laboratory records.
-
-                        Unimplemented modules are explicitly
-                        identified, with unavailable metrics
-                        and disabled administrative controls.
-
-                        Select any screenshot to view it
-                        at full resolution.
-
-                    </p>
-
-
-                    <div class="gallery">
-
-
-                        <!-- OVERVIEW -->
-
-                        <figure class="screenshot featured">
-
-                            <a
-                                href="assets/images/nexus-v2-overview.png"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-
-                                <img
-                                    src="assets/images/nexus-v2-overview.png"
-                                    alt="Nexus authenticated dashboard displaying two stored security events and verified infrastructure connectivity"
-                                    loading="lazy"
-                                >
-
-                            </a>
-
-                            <figcaption>
-
-                                <span class="screenshot-title">
-                                    01 / Security operations overview
-                                </span>
-
-                                Authenticated dashboard with
-                                live backend connectivity,
-                                database readiness, verified
-                                account identity, and an
-                                organization-scoped security
-                                event count.
-
-                            </figcaption>
-
-                        </figure>
-
-
-                        <!-- EVENT EXPLORER -->
-
-                        <figure class="screenshot featured">
-
-                            <a
-                                href="assets/images/nexus-v2-events.png"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-
-                                <img
-                                    src="assets/images/nexus-v2-events.png"
-                                    alt="Connected Nexus event explorer displaying two stored synthetic security events"
-                                    loading="lazy"
-                                >
-
-                            </a>
-
-                            <figcaption>
-
-                                <span class="screenshot-title">
-                                    02 / Connected security event explorer
-                                </span>
-
-                                Security events retrieved from
-                                the PostgreSQL database through
-                                the authenticated backend.
-
-                                The interface distinguishes
-                                total stored records, loaded
-                                records, and distinct loaded
-                                event sources.
-
-                            </figcaption>
-
-                        </figure>
-
-
-                        <!-- EVENT SEARCH -->
-
-                        <figure class="screenshot">
-
-                            <a
-                                href="assets/images/nexus-v2-event-search.png"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-
-                                <img
-                                    src="assets/images/nexus-v2-event-search.png"
-                                    alt="Nexus event explorer filtering loaded security records by source and severity"
-                                    loading="lazy"
-                                >
-
-                            </a>
-
-                            <figcaption>
-
-                                <span class="screenshot-title">
-                                    03 / Event search and filtering
-                                </span>
-
-                                Functional search and severity
-                                filtering across the latest
-                                loaded security records.
-
-                                The demonstrated search reduces
-                                two loaded records to one
-                                matching result.
-
-                            </figcaption>
-
-                        </figure>
-
-
-                        <!-- EVENT DETAILS -->
-
-                        <figure class="screenshot">
-
-                            <a
-                                href="assets/images/nexus-v2-event-details.png"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-
-                                <img
-                                    src="assets/images/nexus-v2-event-details.png"
-                                    alt="Nexus selected security event showing its identifier, organization, and source information"
-                                    loading="lazy"
-                                >
-
-                            </a>
-
-                            <figcaption>
-
-                                <span class="screenshot-title">
-                                    04 / Security event inspection
-                                </span>
-
-                                Individual event inspection
-                                showing stored identifiers,
-                                organization ownership,
-                                source information, timestamps,
-                                reported severity, and event
-                                message.
-
-                            </figcaption>
-
-                        </figure>
-
-
-                        <!-- LOGIN -->
-
-                        <figure class="screenshot">
-
-                            <a
-                                href="assets/images/nexus-v2-login.png"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-
-                                <img
-                                    src="assets/images/nexus-v2-login.png"
-                                    alt="Refined Nexus native Windows graphical authentication interface"
-                                    loading="lazy"
-                                >
-
-                            </a>
-
-                            <figcaption>
-
-                                <span class="screenshot-title">
-                                    05 / Native authentication
-                                </span>
-
-                                Refined graphical login interface
-                                with masked password input,
-                                local authentication, and
-                                live backend connection status.
-
-                            </figcaption>
-
-                        </figure>
-
-
-                        <!-- INCIDENTS -->
-
-                        <figure class="screenshot">
-
-                            <a
-                                href="assets/images/nexus-v2-incidents.png"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-
-                                <img
-                                    src="assets/images/nexus-v2-incidents.png"
-                                    alt="Nexus incident management workspace development preview"
-                                    loading="lazy"
-                                >
-
-                            </a>
-
-                            <figcaption>
-
-                                <span class="screenshot-title">
-                                    06 / Incident management
-                                </span>
-
-                                Development preview of the
-                                future incident investigation
-                                workspace, including incident
-                                metrics, assignment controls,
-                                and investigation queues.
-
-                                Backend functionality is not
-                                yet implemented.
-
-                            </figcaption>
-
-                        </figure>
-
-
-                        <!-- EVIDENCE -->
-
-                        <figure class="screenshot">
-
-                            <a
-                                href="assets/images/nexus-v2-evidence.png"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-
-                                <img
-                                    src="assets/images/nexus-v2-evidence.png"
-                                    alt="Nexus evidence management and planned chain of custody workspace"
-                                    loading="lazy"
-                                >
-
-                            </a>
-
-                            <figcaption>
-
-                                <span class="screenshot-title">
-                                    07 / Evidence and chain of custody
-                                </span>
-
-                                Development preview of planned
-                                evidence inventory, SHA-256
-                                verification, evidence
-                                properties, and chain-of-custody
-                                records.
-
-                                Evidence processing is not yet
-                                implemented.
-
-                            </figcaption>
-
-                        </figure>
-
-
-                        <!-- GUARDIAN -->
-
-                        <figure class="screenshot">
-
-                            <a
-                                href="assets/images/nexus-v2-guardian.png"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-
-                                <img
-                                    src="assets/images/nexus-v2-guardian.png"
-                                    alt="Nexus Guardian planned platform integrity monitoring workspace"
-                                    loading="lazy"
-                                >
-
-                            </a>
-
-                            <figcaption>
-
-                                <span class="screenshot-title">
-                                    08 / Nexus Guardian
-                                </span>
-
-                                Development preview of a future
-                                platform integrity monitoring
-                                component intended to support
-                                configuration verification,
-                                service monitoring, and
-                                independent security checks.
-
-                                Guardian is not yet operational.
-
-                            </figcaption>
-
-                        </figure>
+                    <div class="metric-grid">
+
+                        <div class="metric">
+                            <span class="metric-value">24</span>
+                            <span class="metric-label">
+                                Stored synthetic security events
+                            </span>
+                        </div>
+
+                        <div class="metric">
+                            <span class="metric-value">25</span>
+                            <span class="metric-label">
+                                Generated security alerts
+                            </span>
+                        </div>
+
+                        <div class="metric">
+                            <span class="metric-value">24</span>
+                            <span class="metric-label">
+                                Active laboratory alerts
+                            </span>
+                        </div>
+
+                        <div class="metric">
+                            <span class="metric-value">1</span>
+                            <span class="metric-label">
+                                Active synthetic incident
+                            </span>
+                        </div>
 
                     </div>
+
+                    <p class="muted" style="margin-top: 20px;">
+                        These figures represent a verified laboratory
+                        snapshot, not live customer activity or
+                        production threat monitoring.
+                    </p>
+
+                    <h4>Operational desktop capabilities</h4>
+
+                    <ul>
+                        <li>Authenticated security operations dashboard.</li>
+                        <li>Live backend and database readiness indicators.</li>
+                        <li>Organization-scoped event exploration.</li>
+                        <li>Security alert queue and investigation controls.</li>
+                        <li>Incident creation and investigation workspace.</li>
+                        <li>Persistent alert and incident history.</li>
+                        <li>Session expiration and authenticated logout.</li>
+                    </ul>
 
                 </div>
 
@@ -1274,12 +1006,13 @@
                         <div class="architecture-node">
 
                             <strong>
-                                Identity and telemetry services
+                                Identity and security operations services
                             </strong>
 
                             <span>
-                                Role checks / Event validation /
-                                Organization-scoped repository
+                                Role checks / Event normalization /
+                                Detection engine / Alert management /
+                                Incident management
                             </span>
 
                         </div>
@@ -1631,8 +1364,73 @@
                         </div>
 
 
-                        <div class="capability">
 
+                        <div class="capability">
+                            <h4>Event normalization and preservation</h4>
+                            <ul>
+                                <li>Structured event normalization.</li>
+                                <li>Source-specific event import contracts.</li>
+                                <li>Original-record preservation.</li>
+                                <li>Original-record hash storage.</li>
+                                <li>Organization-scoped original records.</li>
+                                <li>Authenticated event search API.</li>
+                                <li>Original-record retrieval API.</li>
+                                <li>Atomic event and original-record storage.</li>
+                                <li>Restricted record modification permissions.</li>
+                            </ul>
+                        </div>
+
+                        <div class="capability">
+                            <h4>Native threat detection</h4>
+                            <ul>
+                                <li>Deterministic detection rules.</li>
+                                <li>Authentication failure detection.</li>
+                                <li>Repeated authentication failure detection.</li>
+                                <li>Versioned detection rule identifiers.</li>
+                                <li>Persistent security findings.</li>
+                                <li>Supporting security event associations.</li>
+                                <li>Finding deduplication.</li>
+                                <li>Organization-scoped detection execution.</li>
+                                <li>No external AI service required.</li>
+                            </ul>
+                        </div>
+
+                        <div class="capability">
+                            <h4>Security alert management</h4>
+                            <ul>
+                                <li>Persistent alert generation from findings.</li>
+                                <li>Organization-scoped alert queues.</li>
+                                <li>Severity and rule information.</li>
+                                <li>Alert acknowledgment and self-assignment.</li>
+                                <li>Investigation and resolution workflows.</li>
+                                <li>Alert reopening and assignment release.</li>
+                                <li>Required resolution and reopening notes.</li>
+                                <li>Version-based conflict detection.</li>
+                                <li>Persistent alert action history.</li>
+                                <li>Connected graphical alert workspace.</li>
+                                <li>Live active-alert dashboard metrics.</li>
+                            </ul>
+                        </div>
+
+                        <div class="capability">
+                            <h4>Incident management</h4>
+                            <ul>
+                                <li>Persistent incident creation.</li>
+                                <li>Incident titles and descriptions.</li>
+                                <li>Severity and priority classification.</li>
+                                <li>Organization-scoped incident queues.</li>
+                                <li>Alert-to-incident associations.</li>
+                                <li>Investigation notes and history.</li>
+                                <li>Controlled incident status transitions.</li>
+                                <li>Version-based update conflict protection.</li>
+                                <li>Incident containment status tracking.</li>
+                                <li>Resolution, closure, and reopening.</li>
+                                <li>Connected graphical incident workspace.</li>
+                                <li>Live active-incident dashboard metrics.</li>
+                            </ul>
+                        </div>
+
+<div class="capability">
                             <h4>Engineering and validation</h4>
 
                             <ul>
@@ -1698,7 +1496,7 @@
                         <span>Automated regression tests</span>
 
                         <span class="validation-result">
-                            138 passed
+                            293 passed
                         </span>
 
                     </div>
@@ -1783,8 +1581,134 @@
 
                     </div>
 
-                    <p class="muted" style="margin-top: 20px;">
 
+                    <div class="validation-row">
+                        <span>Event normalization database checks</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Original-record transaction rollback</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Detection database security checks</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Detection finding deduplication</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Alert database security checks</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Alert history consistency</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Cross-organization finding references</span>
+                        <span class="validation-result">
+                            Rejected
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Failed alert history insertion rollback</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Incident API integration checks</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Incident lifecycle demonstration</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Incident database security checks</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Incident alert associations</span>
+                        <span class="validation-result">
+                            Verified
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Organization context cleanup</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Database migration consistency</span>
+                        <span class="validation-result">
+                            0010 / Head
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Python dependency consistency</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Windows firewall profiles</span>
+                        <span class="validation-result">
+                            Enabled
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Backend and database listeners</span>
+                        <span class="validation-result">
+                            Loopback only
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Git working tree</span>
+                        <span class="validation-result">
+                            Clean
+                        </span>
+                    </div>
+
+                    <p class="muted" style="margin-top: 20px;">
                         These results document specific
                         development checks.
 
@@ -1847,14 +1771,17 @@
                             </li>
 
                             <li>
-                                Threat detection and alert generation
-                                are not implemented.
+                                Native detection currently uses a limited
+                                collection of rules tested against
+                                synthetic laboratory data. Continuous
+                                production detection is not established.
                             </li>
 
                             <li>
-                                Incident management, evidence processing,
-                                reporting, and remediation remain
-                                planned capabilities.
+                                Incident management records investigation
+                                activity and lifecycle changes, but
+                                does not execute remediation. Evidence
+                                management and reporting remain planned.
                             </li>
 
                             <li>
@@ -1863,20 +1790,36 @@
                             </li>
 
                             <li>
-                                Original raw-record preservation,
-                                retention management, and large-scale
-                                search remain future work.
+                                Original-record preservation is implemented.
+                                Retention management, large-scale search,
+                                and independent evidence integrity
+                                verification remain future work.
                             </li>
 
                             <li>
-                                Database backup restoration has
-                                not yet been verified.
+                                Database backup archives have been created
+                                and their archive contents inspected.
+                                A complete restoration exercise remains
+                                outstanding.
                             </li>
 
                             <li>
-                                Independent security assessment
+                                Independent security assessment,
+                                dependency vulnerability auditing,
                                 and production hardening remain
                                 necessary.
+                            </li>
+
+                            <li>
+                                Alert and incident history are
+                                restricted against application-level
+                                modification but are not independently
+                                tamper-evident.
+                            </li>
+
+                            <li>
+                                Only synthetic laboratory security
+                                data is authorized for this environment.
                             </li>
 
                         </ul>
@@ -1980,8 +1923,8 @@
                             Unit 6 &mdash; Event normalization and storage
                         </span>
 
-                        <span class="roadmap-status next">
-                            Next
+                        <span class="roadmap-status complete">
+                            Complete
                         </span>
 
                     </div>
@@ -1992,8 +1935,8 @@
                             Unit 7 &mdash; Detection engine
                         </span>
 
-                        <span class="roadmap-status planned">
-                            Planned
+                        <span class="roadmap-status complete">
+                            Complete
                         </span>
 
                     </div>
@@ -2004,8 +1947,8 @@
                             Unit 8 &mdash; Security alert management
                         </span>
 
-                        <span class="roadmap-status planned">
-                            Planned
+                        <span class="roadmap-status complete">
+                            Complete
                         </span>
 
                     </div>
@@ -2016,8 +1959,8 @@
                             Unit 9 &mdash; Incident management
                         </span>
 
-                        <span class="roadmap-status planned">
-                            Planned
+                        <span class="roadmap-status complete">
+                            Complete
                         </span>
 
                     </div>
@@ -2028,8 +1971,8 @@
                             Unit 10 &mdash; Evidence management
                         </span>
 
-                        <span class="roadmap-status planned">
-                            Planned
+                        <span class="roadmap-status next">
+                            Next
                         </span>
 
                     </div>
@@ -2150,7 +2093,241 @@
             </p>
 
 
-            <!-- LATEST: UNIT 5 -->
+
+
+            <article class="journal-entry">
+
+                <time class="journal-date" datetime="2026-11-29">
+                    November 29, 2026 / Night
+                </time>
+
+                <h3>Units 1-9 &mdash; Cumulative engineering review</h3>
+
+                <p>
+                    Conducted a cumulative regression and security
+                    review before beginning evidence management.
+                    The objective was to identify regressions and
+                    incomplete validation from earlier milestones.
+                </p>
+
+                <ul>
+                    <li>Executed all 293 automated tests successfully.</li>
+                    <li>Verified the ten-revision migration chain.</li>
+                    <li>Confirmed the database is at migration 0010.</li>
+                    <li>Repeated normalization database checks.</li>
+                    <li>Repeated native detection database checks.</li>
+                    <li>Repeated alert database security checks.</li>
+                    <li>Repeated incident database security checks.</li>
+                    <li>Verified organization-scoped record access.</li>
+                    <li>Confirmed organization context cleanup.</li>
+                    <li>Verified Windows firewall configuration.</li>
+                    <li>Confirmed loopback-only service listeners.</li>
+                    <li>Repeated authenticated incident integration checks.</li>
+                    <li>Confirmed Python dependency consistency.</li>
+                    <li>Confirmed a clean main development branch.</li>
+                </ul>
+
+                <p style="margin-top: 20px;">
+                    A temporary API audit initially returned an
+                    authentication failure. Subsequent graphical login
+                    and the established incident integration utility
+                    successfully authenticated, retrieved authorized
+                    records, and confirmed server-side logout.
+                </p>
+
+                <p>
+                    Outstanding validation includes a complete database
+                    restoration exercise, dependency vulnerability
+                    auditing, and broader independent security testing.
+                    The passing checks do not establish production
+                    readiness.
+                </p>
+
+            </article>
+
+
+            <article class="journal-entry">
+
+                <time class="journal-date" datetime="2026-11-29">
+                    November 29, 2026 / Evening
+                </time>
+
+                <h3>Unit 9 &mdash; Incident management</h3>
+
+                <p>
+                    Implemented the first operational incident
+                    management subsystem, connecting security alerts
+                    to persistent investigation records.
+                </p>
+
+                <ul>
+                    <li>Created database migration 0010.</li>
+                    <li>Established incident lifecycle domain rules.</li>
+                    <li>Implemented severity and priority validation.</li>
+                    <li>Created organization-scoped incident storage.</li>
+                    <li>Implemented incident-to-alert associations.</li>
+                    <li>Added investigation notes and history.</li>
+                    <li>Implemented version-based update protection.</li>
+                    <li>Added authenticated incident API operations.</li>
+                    <li>Connected the graphical incident workspace.</li>
+                    <li>Connected the active-incident dashboard count.</li>
+                </ul>
+
+                <p style="margin-top: 20px;">
+                    The live incident lifecycle demonstration verified
+                    creation, alert association, investigation notes,
+                    status changes, closure, and reopening.
+                    Rejected updates did not modify the incident or
+                    its investigation history.
+                </p>
+
+                <p>
+                    Database validation confirmed organization-scoped
+                    incident records, preserved history, restricted
+                    deletion, and transaction context cleanup.
+                    The automated test suite reached 293 passing tests.
+                </p>
+
+                <p>
+                    Incident status changes represent analyst-recorded
+                    investigation activity. They do not execute actions
+                    against external systems.
+                </p>
+
+            </article>
+
+
+            <article class="journal-entry">
+
+                <time class="journal-date" datetime="2026-11-29">
+                    November 29, 2026 / Evening
+                </time>
+
+                <h3>Unit 8 &mdash; Security alert management</h3>
+
+                <p>
+                    Extended the native detection engine with
+                    persistent, actionable security alerts and an
+                    authenticated analyst investigation workflow.
+                </p>
+
+                <ul>
+                    <li>Created database migration 0009.</li>
+                    <li>Implemented alert generation from stored findings.</li>
+                    <li>Established finding-to-alert uniqueness.</li>
+                    <li>Added acknowledgment and assignment workflows.</li>
+                    <li>Implemented investigation and resolution states.</li>
+                    <li>Added controlled alert reopening.</li>
+                    <li>Required notes for resolution and reopening.</li>
+                    <li>Implemented version-based conflict protection.</li>
+                    <li>Preserved alert action history.</li>
+                    <li>Connected the native graphical alert workspace.</li>
+                    <li>Connected active-alert dashboard metrics.</li>
+                </ul>
+
+                <p style="margin-top: 20px;">
+                    During graphical integration, a Python widget
+                    attribute conflicted with an inherited Qt method.
+                    The issue was corrected and the application was
+                    relaunched successfully.
+                </p>
+
+                <p>
+                    The laboratory demonstration displayed 25 alerts,
+                    including 24 active alerts and one resolved alert.
+                    Automated regression testing reached 258 passing
+                    tests.
+                </p>
+
+            </article>
+
+
+            <article class="journal-entry">
+
+                <time class="journal-date" datetime="2026-11-29">
+                    November 29, 2026 / Afternoon
+                </time>
+
+                <h3>Unit 7 &mdash; Native threat detection</h3>
+
+                <p>
+                    Implemented a native rule-based security detection
+                    engine that evaluates stored security events and
+                    produces persistent detection findings.
+                </p>
+
+                <ul>
+                    <li>Created database migration 0008.</li>
+                    <li>Implemented native detection domain rules.</li>
+                    <li>Added authentication failure detection.</li>
+                    <li>Added repeated authentication failure detection.</li>
+                    <li>Preserved rule identifiers and versions.</li>
+                    <li>Associated findings with supporting events.</li>
+                    <li>Implemented finding deduplication.</li>
+                    <li>Added authenticated detection API operations.</li>
+                    <li>Validated restricted database permissions.</li>
+                    <li>Verified organization-scoped finding access.</li>
+                </ul>
+
+                <p style="margin-top: 20px;">
+                    Native detection was demonstrated using synthetic
+                    laboratory records. The database security checks
+                    passed, and automated regression testing reached
+                    227 passing tests.
+                </p>
+
+                <p>
+                    The detection subsystem operates without a paid
+                    external API or AI inference service.
+                </p>
+
+            </article>
+
+
+            <article class="journal-entry">
+
+                <time class="journal-date" datetime="2026-11-29">
+                    November 29, 2026
+                </time>
+
+                <h3>Unit 6 &mdash; Event normalization and storage</h3>
+
+                <p>
+                    Extended the original telemetry subsystem with
+                    normalized event processing and original-record
+                    preservation.
+                </p>
+
+                <ul>
+                    <li>Created database migration 0007.</li>
+                    <li>Implemented source-specific event normalization.</li>
+                    <li>Added original-record preservation.</li>
+                    <li>Added original-record hash storage.</li>
+                    <li>Implemented authenticated event import.</li>
+                    <li>Implemented event search API operations.</li>
+                    <li>Implemented original-record retrieval.</li>
+                    <li>Applied organization-scoped storage controls.</li>
+                    <li>Validated atomic storage transactions.</li>
+                </ul>
+
+                <p style="margin-top: 20px;">
+                    Database validation confirmed that an invalid
+                    original-record insertion causes the associated
+                    event transaction to roll back. This prevents
+                    incomplete storage operations.
+                </p>
+
+                <p>
+                    This milestone establishes the normalized data
+                    foundation required by the native detection engine.
+                </p>
+
+            </article>
+
+
+            <!-- HISTORICAL: UNIT 5 -->
+
+
 
             <article class="journal-entry">
 
