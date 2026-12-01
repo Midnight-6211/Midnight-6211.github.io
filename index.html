@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -76,12 +75,6 @@
             outline-offset: 5px;
         }
 
-        img {
-            display: block;
-            max-width: 100%;
-            height: auto;
-        }
-
         h1,
         h2,
         h3,
@@ -131,7 +124,6 @@
                 var(--content-width),
                 calc(100% - 48px)
             );
-
             margin-inline: auto;
         }
 
@@ -139,7 +131,6 @@
             position: sticky;
             top: 0;
             z-index: 10;
-
             background: var(--background);
             border-bottom: 1px solid var(--border);
         }
@@ -295,51 +286,6 @@
             line-height: 1.6;
         }
 
-        .gallery {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 18px;
-        }
-
-        figure {
-            margin: 0;
-            min-width: 0;
-        }
-
-        .screenshot {
-            overflow: hidden;
-            border: 1px solid var(--border);
-            border-radius: 9px;
-            background: var(--surface-alt);
-        }
-
-        .screenshot img {
-            width: 100%;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .screenshot a:hover img {
-            opacity: 0.88;
-        }
-
-        .screenshot figcaption {
-            padding: 16px;
-            color: var(--muted);
-            font-size: 0.88rem;
-            line-height: 1.65;
-        }
-
-        .screenshot-title {
-            display: block;
-            color: var(--text);
-            font-weight: 650;
-            margin-bottom: 6px;
-        }
-
-        .featured {
-            grid-column: 1 / -1;
-        }
-
         .capability-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -434,7 +380,6 @@
             justify-content: space-between;
             align-items: center;
             gap: 15px;
-
             padding-block: 13px;
             border-bottom: 1px solid var(--border);
         }
@@ -536,7 +481,6 @@
         }
 
         @media (max-width: 850px) {
-
             .metric-grid {
                 grid-template-columns:
                     repeat(2, minmax(0, 1fr));
@@ -554,7 +498,6 @@
         }
 
         @media (max-width: 600px) {
-
             .container {
                 width: calc(100% - 32px);
             }
@@ -567,7 +510,6 @@
                 padding-block: 42px;
             }
 
-            .gallery,
             .capability-grid {
                 grid-template-columns: 1fr;
             }
@@ -607,7 +549,6 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
-
             html {
                 scroll-behavior: auto;
             }
@@ -620,7 +561,6 @@
     <!-- SITE NAVIGATION -->
 
     <header class="site-header">
-
         <div class="container header-inner">
 
             <a class="brand" href="#">
@@ -644,9 +584,7 @@
             </nav>
 
         </div>
-
     </header>
-
 
     <main class="container">
 
@@ -663,11 +601,9 @@
             </h1>
 
             <p class="hero-description">
-
                 I'm a student developer interested in
                 software engineering, cybersecurity,
                 networking, and systems infrastructure.
-
             </p>
 
             <a class="button" href="#projects">
@@ -676,7 +612,6 @@
 
         </section>
 
-
         <!-- ABOUT -->
 
         <section class="section" id="about">
@@ -684,44 +619,35 @@
             <h2>About me</h2>
 
             <p>
-
                 I learn by building projects, working through
                 technical problems, and documenting my progress.
-
             </p>
 
             <p>
-
                 My current focus is secure application
                 development, backend systems, database
                 engineering, and cybersecurity engineering.
 
                 I'm developing my skills through hands-on
                 experience and independent study.
-
             </p>
 
             <p>
-
                 My approach emphasizes structured development,
                 security by design, automated testing,
                 technical documentation, and continuous
                 improvement.
-
             </p>
 
             <p>
-
                 This portfolio documents both the software
                 I develop and the engineering process behind it,
                 including implementation decisions, technical
                 challenges, validation procedures, and known
                 limitations.
-
             </p>
 
         </section>
-
 
         <!-- PROJECTS -->
 
@@ -740,43 +666,50 @@
                 </h3>
 
                 <p class="project-meta">
-
                     Independent cybersecurity software project
                     &mdash; Version 0.0.1-dev
-
                 </p>
 
                 <p>
-
                     Nexus is an independent cybersecurity
                     platform in development. It combines a
                     native Windows desktop application with
                     a centralized backend and persistent
                     database.
-
                 </p>
 
                 <p>
-
                     Its long-term objective is to support
                     security telemetry analysis, threat
                     detection, incident investigation,
                     evidence management, security reporting,
                     and human-led incident response.
-
                 </p>
 
                 <p>
+                    The current development build supports
+                    authenticated security event ingestion,
+                    event normalization, original-record
+                    preservation, native threat detection,
+                    alert triage, incident management,
+                    evidence preservation, integrity
+                    verification, and manual response and
+                    remediation tracking.
+                </p>
 
-                    The current development build supports authenticated
-                    security event ingestion, event normalization,
-                    original-record preservation, native threat
-                    detection, alert triage, and incident management.
+                <p>
+                    These capabilities are connected to a
+                    native Windows desktop application and
+                    validated using synthetic laboratory
+                    security data.
+                </p>
 
-                    These capabilities are connected to a native
-                    Windows desktop application and validated using
-                    synthetic laboratory security data.
-
+                <p>
+                    Nexus is designed around controlled
+                    investigation workflows, restricted
+                    database access, organization-scoped
+                    security records, and accountable
+                    human decision-making.
                 </p>
 
                 <div class="tags">
@@ -789,11 +722,11 @@
                     <span class="tag">PySide6</span>
                     <span class="tag">Qt Widgets</span>
                     <span class="tag">REST API</span>
+                    <span class="tag">SHA-256</span>
                     <span class="tag">Git</span>
                     <span class="tag">Windows</span>
 
                 </div>
-
 
                 <!-- DEVELOPMENT STATISTICS -->
 
@@ -802,36 +735,37 @@
                     <h3>Development snapshot</h3>
 
                     <p class="muted">
-                        Last updated November 29, 2026.
-                        Metrics reflect the current local
+                        Last updated December 1, 2026.
+                        Metrics reflect the completion of
+                        Unit 11 and the current local
                         development milestone.
                     </p>
 
                     <div class="metric-grid">
 
                         <div class="metric">
-                            <span class="metric-value">293</span>
+                            <span class="metric-value">346</span>
                             <span class="metric-label">
                                 Passing automated tests
                             </span>
                         </div>
 
                         <div class="metric">
-                            <span class="metric-value">27</span>
+                            <span class="metric-value">32+</span>
                             <span class="metric-label">
                                 Implemented API operations
                             </span>
                         </div>
 
                         <div class="metric">
-                            <span class="metric-value">10</span>
+                            <span class="metric-value">12</span>
                             <span class="metric-label">
                                 Database migrations
                             </span>
                         </div>
 
                         <div class="metric">
-                            <span class="metric-value">10/16</span>
+                            <span class="metric-value">12/16</span>
                             <span class="metric-label">
                                 Completed development milestones
                             </span>
@@ -867,21 +801,32 @@
 
                     </div>
 
+                    <p class="muted" style="margin-top: 20px;">
+                        The latest completed milestone was
+                        integrated through pull request #14.
+                        The API operation count represents
+                        a confirmed minimum.
+                        Graphical workspace counts include
+                        interfaces reserved for future
+                        functionality.
+                    </p>
+
                 </div>
 
-
-
-                <!-- UNIT 9 PORTFOLIO UPDATE -->
+                <!-- OPERATIONAL SNAPSHOT -->
 
                 <div class="subsection">
 
                     <h3>Operational development snapshot</h3>
 
                     <p>
-                        The current laboratory environment demonstrates
-                        a connected security operations workflow,
-                        from event ingestion through incident
-                        investigation.
+                        The current laboratory environment
+                        demonstrates a connected security
+                        operations workflow, from event
+                        ingestion and threat detection through
+                        incident investigation, evidence
+                        preservation, and human-led response
+                        tracking.
                     </p>
 
                     <div class="metric-grid">
@@ -914,28 +859,212 @@
                             </span>
                         </div>
 
+                        <div class="metric">
+                            <span class="metric-value">2</span>
+                            <span class="metric-label">
+                                Preserved synthetic evidence records
+                            </span>
+                        </div>
+
+                        <div class="metric">
+                            <span class="metric-value">1</span>
+                            <span class="metric-label">
+                                Recorded manual response plan
+                            </span>
+                        </div>
+
+                        <div class="metric">
+                            <span class="metric-value">4</span>
+                            <span class="metric-label">
+                                Loaded security event sources
+                            </span>
+                        </div>
+
+                        <div class="metric">
+                            <span class="metric-value">75%</span>
+                            <span class="metric-label">
+                                Development milestones completed
+                            </span>
+                        </div>
+
                     </div>
 
                     <p class="muted" style="margin-top: 20px;">
-                        These figures represent a verified laboratory
-                        snapshot, not live customer activity or
-                        production threat monitoring.
+                        These figures represent observed
+                        laboratory snapshots across recent
+                        development milestones, not live
+                        customer activity or production
+                        threat monitoring. Milestone completion
+                        is not a measure of production readiness.
                     </p>
 
                     <h4>Operational desktop capabilities</h4>
 
                     <ul>
-                        <li>Authenticated security operations dashboard.</li>
-                        <li>Live backend and database readiness indicators.</li>
-                        <li>Organization-scoped event exploration.</li>
-                        <li>Security alert queue and investigation controls.</li>
-                        <li>Incident creation and investigation workspace.</li>
-                        <li>Persistent alert and incident history.</li>
-                        <li>Session expiration and authenticated logout.</li>
+                        <li>
+                            Authenticated security operations dashboard.
+                        </li>
+                        <li>
+                            Live backend and database readiness indicators.
+                        </li>
+                        <li>
+                            Organization-scoped event exploration.
+                        </li>
+                        <li>
+                            Security alert queue and investigation controls.
+                        </li>
+                        <li>
+                            Incident creation and investigation workspace.
+                        </li>
+                        <li>
+                            Persistent alert and incident history.
+                        </li>
+                        <li>
+                            Incident-linked evidence management.
+                        </li>
+                        <li>
+                            Evidence metadata and SHA-256 inspection.
+                        </li>
+                        <li>
+                            Evidence integrity verification and custody history.
+                        </li>
+                        <li>
+                            Manual response planning and tracking.
+                        </li>
+                        <li>
+                            Analyst-recorded remediation verification.
+                        </li>
+                        <li>
+                            Session expiration and authenticated logout.
+                        </li>
                     </ul>
 
                 </div>
 
+                <!-- SECURITY OPERATIONS WORKFLOW -->
+
+                <div class="subsection">
+
+                    <h3>Security operations workflow</h3>
+
+                    <p>
+                        Nexus connects individual security
+                        engineering subsystems into a
+                        structured investigation workflow.
+                        Each stage produces records that
+                        support subsequent analyst decisions.
+                    </p>
+
+                    <div class="architecture">
+
+                        <div class="architecture-node">
+                            <strong>Security event ingestion</strong>
+                            <span>
+                                Authenticated submission and
+                                structured event validation
+                            </span>
+                        </div>
+
+                        <div class="architecture-connection">
+                            <span class="architecture-arrow">
+                                &#8595;
+                            </span>
+                        </div>
+
+                        <div class="architecture-node">
+                            <strong>Normalization and preservation</strong>
+                            <span>
+                                Consistent event representation
+                                and original-record retention
+                            </span>
+                        </div>
+
+                        <div class="architecture-connection">
+                            <span class="architecture-arrow">
+                                &#8595;
+                            </span>
+                        </div>
+
+                        <div class="architecture-node">
+                            <strong>Native threat detection</strong>
+                            <span>
+                                Deterministic rules and
+                                persistent security findings
+                            </span>
+                        </div>
+
+                        <div class="architecture-connection">
+                            <span class="architecture-arrow">
+                                &#8595;
+                            </span>
+                        </div>
+
+                        <div class="architecture-node">
+                            <strong>Alert investigation</strong>
+                            <span>
+                                Alert generation, assignment,
+                                triage, and action history
+                            </span>
+                        </div>
+
+                        <div class="architecture-connection">
+                            <span class="architecture-arrow">
+                                &#8595;
+                            </span>
+                        </div>
+
+                        <div class="architecture-node">
+                            <strong>Incident management</strong>
+                            <span>
+                                Investigation records,
+                                linked alerts, notes,
+                                and lifecycle tracking
+                            </span>
+                        </div>
+
+                        <div class="architecture-connection">
+                            <span class="architecture-arrow">
+                                &#8595;
+                            </span>
+                        </div>
+
+                        <div class="architecture-node">
+                            <strong>Evidence preservation</strong>
+                            <span>
+                                Original bytes, SHA-256 hashes,
+                                incident associations,
+                                and custody records
+                            </span>
+                        </div>
+
+                        <div class="architecture-connection">
+                            <span class="architecture-arrow">
+                                &#8595;
+                            </span>
+                        </div>
+
+                        <div class="architecture-node">
+                            <strong>Human-led incident response</strong>
+                            <span>
+                                Manual response plans,
+                                externally performed actions,
+                                and recorded verification
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <p class="muted">
+                        This diagram represents the logical
+                        investigation workflow rather than
+                        an unattended automation pipeline.
+                        Detection execution, investigation
+                        decisions, evidence collection,
+                        and response actions require
+                        appropriate human involvement.
+                    </p>
+
+                </div>
 
                 <!-- SYSTEM ARCHITECTURE -->
 
@@ -944,7 +1073,6 @@
                     <h3>System architecture</h3>
 
                     <p>
-
                         Nexus separates its graphical interface,
                         backend application logic, authentication,
                         authorization, and persistent storage.
@@ -952,108 +1080,84 @@
                         The desktop application communicates
                         with the backend instead of connecting
                         directly to the database.
-
                     </p>
 
                     <div class="architecture">
 
                         <div class="architecture-node">
-
                             <strong>
                                 Native Windows desktop client
                             </strong>
-
                             <span>
                                 Python / PySide6 / Qt Widgets
                             </span>
-
                         </div>
 
                         <div class="architecture-connection">
-
                             <span class="architecture-arrow">
                                 &#8597;
                             </span>
-
                             Authenticated local REST API
-
                         </div>
 
                         <div class="architecture-node">
-
                             <strong>
                                 Nexus application backend
                             </strong>
-
                             <span>
                                 FastAPI / Request validation /
                                 Session enforcement
                             </span>
-
                         </div>
 
                         <div class="architecture-connection">
-
                             <span class="architecture-arrow">
                                 &#8597;
                             </span>
-
                             Authentication, authorization,
                             and organization context
-
                         </div>
 
                         <div class="architecture-node">
-
                             <strong>
                                 Identity and security operations services
                             </strong>
-
                             <span>
                                 Role checks / Event normalization /
                                 Detection engine / Alert management /
-                                Incident management
+                                Incident management / Evidence management /
+                                Response tracking
                             </span>
-
                         </div>
 
                         <div class="architecture-connection">
-
                             <span class="architecture-arrow">
                                 &#8597;
                             </span>
-
                             Restricted database connections
-
                         </div>
 
                         <div class="architecture-node">
-
                             <strong>
                                 PostgreSQL database
                             </strong>
-
                             <span>
                                 Persistent records /
                                 Database constraints /
                                 Row-level security
                             </span>
-
                         </div>
 
                     </div>
 
                     <p class="muted">
-
                         Current deployment is restricted to
                         a local development environment.
                         Production transport encryption and
                         distributed deployment are future work.
-
                     </p>
 
                 </div>
-
 
                 <!-- IMPLEMENTED CAPABILITIES -->
 
@@ -1063,310 +1167,133 @@
 
                     <div class="capability-grid">
 
-
                         <div class="capability">
 
                             <h4>Application foundation</h4>
 
                             <ul>
-
-                                <li>
-                                    Modular Python application structure
-                                </li>
-
-                                <li>
-                                    Interactive command interface
-                                </li>
-
-                                <li>
-                                    Persistent application logging
-                                </li>
-
-                                <li>
-                                    Local configuration management
-                                </li>
-
-                                <li>
-                                    Application metadata and error handling
-                                </li>
-
+                                <li>Modular Python application structure.</li>
+                                <li>Interactive command interface.</li>
+                                <li>Persistent application logging.</li>
+                                <li>Local configuration management.</li>
+                                <li>Application metadata and error handling.</li>
                             </ul>
 
                         </div>
-
 
                         <div class="capability">
 
                             <h4>Backend infrastructure</h4>
 
                             <ul>
-
-                                <li>FastAPI REST backend</li>
-
-                                <li>
-                                    Local client-server communication
-                                </li>
-
-                                <li>
-                                    Configurable server startup
-                                </li>
-
-                                <li>
-                                    Backend health monitoring
-                                </li>
-
-                                <li>
-                                    Database-aware readiness checks
-                                </li>
-
-                                <li>
-                                    Redacted request validation errors
-                                </li>
-
-                                <li>
-                                    Response caching disabled
-                                </li>
-
+                                <li>FastAPI REST backend.</li>
+                                <li>Local client-server communication.</li>
+                                <li>Configurable server startup.</li>
+                                <li>Backend health monitoring.</li>
+                                <li>Database-aware readiness checks.</li>
+                                <li>Redacted request validation errors.</li>
+                                <li>Response caching disabled.</li>
                             </ul>
 
                         </div>
-
 
                         <div class="capability">
 
                             <h4>Database engineering</h4>
 
                             <ul>
-
-                                <li>
-                                    PostgreSQL persistent storage
-                                </li>
-
-                                <li>
-                                    SQLAlchemy database connectivity
-                                </li>
-
-                                <li>
-                                    Version-controlled Alembic migrations
-                                </li>
-
-                                <li>
-                                    Restricted database accounts
-                                </li>
-
-                                <li>
-                                    Organization and identity relationships
-                                </li>
-
-                                <li>
-                                    Organization-scoped event storage
-                                </li>
-
-                                <li>
-                                    Security event indexes and constraints
-                                </li>
-
-                                <li>
-                                    PostgreSQL row-level security
-                                </li>
-
+                                <li>PostgreSQL persistent storage.</li>
+                                <li>SQLAlchemy database connectivity.</li>
+                                <li>Version-controlled Alembic migrations.</li>
+                                <li>Restricted database accounts.</li>
+                                <li>Organization and identity relationships.</li>
+                                <li>Organization-scoped event storage.</li>
+                                <li>Security event indexes and constraints.</li>
+                                <li>PostgreSQL row-level security.</li>
+                                <li>Persistent evidence and response records.</li>
                             </ul>
 
                         </div>
-
 
                         <div class="capability">
 
                             <h4>Identity and access control</h4>
 
                             <ul>
-
-                                <li>
-                                    Salted password hashing
-                                </li>
-
-                                <li>
-                                    Restricted account provisioning
-                                </li>
-
-                                <li>
-                                    Inactive-by-default user accounts
-                                </li>
-
-                                <li>
-                                    Account activation and deactivation
-                                </li>
-
-                                <li>
-                                    Organization membership and role checks
-                                </li>
-
-                                <li>
-                                    Random bearer session tokens
-                                </li>
-
-                                <li>
-                                    Server-side session token hashing
-                                </li>
-
-                                <li>
-                                    Fifteen-minute session expiration
-                                </li>
-
-                                <li>
-                                    Logout and session invalidation
-                                </li>
-
-                                <li>
-                                    Basic authentication throttling
-                                </li>
-
+                                <li>Salted password hashing.</li>
+                                <li>Restricted account provisioning.</li>
+                                <li>Inactive-by-default user accounts.</li>
+                                <li>Account activation and deactivation.</li>
+                                <li>Organization membership and role checks.</li>
+                                <li>Random bearer session tokens.</li>
+                                <li>Server-side session token hashing.</li>
+                                <li>Fifteen-minute session expiration.</li>
+                                <li>Logout and session invalidation.</li>
+                                <li>Basic authentication throttling.</li>
                             </ul>
 
                         </div>
-
 
                         <div class="capability">
 
                             <h4>Native desktop application</h4>
 
                             <ul>
-
-                                <li>
-                                    Native Windows interface using PySide6
-                                </li>
-
-                                <li>
-                                    Reusable Qt workspace components
-                                </li>
-
-                                <li>
-                                    Dark visual design system
-                                </li>
-
-                                <li>
-                                    Graphical authentication
-                                </li>
-
-                                <li>
-                                    Authenticated account information
-                                </li>
-
-                                <li>
-                                    Session countdown and logout
-                                </li>
-
-                                <li>
-                                    Live infrastructure status
-                                </li>
-
-                                <li>
-                                    Thirteen navigable workspaces
-                                </li>
-
-                                <li>
-                                    Scrollable workspace layouts
-                                </li>
-
+                                <li>Native Windows interface using PySide6.</li>
+                                <li>Reusable Qt workspace components.</li>
+                                <li>Dark visual design system.</li>
+                                <li>Graphical authentication.</li>
+                                <li>Authenticated account information.</li>
+                                <li>Session countdown and logout.</li>
+                                <li>Live infrastructure status.</li>
+                                <li>Thirteen navigable workspaces.</li>
+                                <li>Scrollable workspace layouts.</li>
                             </ul>
 
                         </div>
-
 
                         <div class="capability">
 
                             <h4>Security telemetry</h4>
 
                             <ul>
-
-                                <li>
-                                    Structured security event contract
-                                </li>
-
-                                <li>
-                                    Strict event input validation
-                                </li>
-
-                                <li>
-                                    Timezone-aware timestamp handling
-                                </li>
-
-                                <li>
-                                    Authenticated event submission
-                                </li>
-
-                                <li>
-                                    Organization-scoped event retrieval
-                                </li>
-
-                                <li>
-                                    Duplicate event rejection
-                                </li>
-
-                                <li>
-                                    Restricted event modification permissions
-                                </li>
-
-                                <li>
-                                    Persistent event counts
-                                </li>
-
-                                <li>
-                                    Synthetic telemetry demonstrations
-                                </li>
-
+                                <li>Structured security event contract.</li>
+                                <li>Strict event input validation.</li>
+                                <li>Timezone-aware timestamp handling.</li>
+                                <li>Authenticated event submission.</li>
+                                <li>Organization-scoped event retrieval.</li>
+                                <li>Duplicate event rejection.</li>
+                                <li>Restricted event modification permissions.</li>
+                                <li>Persistent event counts.</li>
+                                <li>Synthetic telemetry demonstrations.</li>
                             </ul>
 
                         </div>
-
 
                         <div class="capability">
 
                             <h4>Graphical event analysis</h4>
 
                             <ul>
-
-                                <li>
-                                    Authorized organization selection
-                                </li>
-
-                                <li>
-                                    Live stored event counts
-                                </li>
-
-                                <li>
-                                    Connected event explorer
-                                </li>
-
-                                <li>
-                                    Search of loaded security records
-                                </li>
-
-                                <li>
-                                    Reported severity filtering
-                                </li>
-
-                                <li>
-                                    Individual event inspection
-                                </li>
-
-                                <li>
-                                    Manual and periodic refresh
-                                </li>
-
+                                <li>Authorized organization selection.</li>
+                                <li>Live stored event counts.</li>
+                                <li>Connected event explorer.</li>
+                                <li>Search of loaded security records.</li>
+                                <li>Reported severity filtering.</li>
+                                <li>Individual event inspection.</li>
+                                <li>Manual and periodic refresh.</li>
                                 <li>
                                     Telemetry hidden when session
-                                    verification fails
+                                    verification fails.
                                 </li>
-
                             </ul>
 
                         </div>
 
-
-
                         <div class="capability">
+
                             <h4>Event normalization and preservation</h4>
+
                             <ul>
                                 <li>Structured event normalization.</li>
                                 <li>Source-specific event import contracts.</li>
@@ -1378,10 +1305,13 @@
                                 <li>Atomic event and original-record storage.</li>
                                 <li>Restricted record modification permissions.</li>
                             </ul>
+
                         </div>
 
                         <div class="capability">
+
                             <h4>Native threat detection</h4>
+
                             <ul>
                                 <li>Deterministic detection rules.</li>
                                 <li>Authentication failure detection.</li>
@@ -1393,10 +1323,13 @@
                                 <li>Organization-scoped detection execution.</li>
                                 <li>No external AI service required.</li>
                             </ul>
+
                         </div>
 
                         <div class="capability">
+
                             <h4>Security alert management</h4>
+
                             <ul>
                                 <li>Persistent alert generation from findings.</li>
                                 <li>Organization-scoped alert queues.</li>
@@ -1410,10 +1343,13 @@
                                 <li>Connected graphical alert workspace.</li>
                                 <li>Live active-alert dashboard metrics.</li>
                             </ul>
+
                         </div>
 
                         <div class="capability">
+
                             <h4>Incident management</h4>
+
                             <ul>
                                 <li>Persistent incident creation.</li>
                                 <li>Incident titles and descriptions.</li>
@@ -1428,45 +1364,78 @@
                                 <li>Connected graphical incident workspace.</li>
                                 <li>Live active-incident dashboard metrics.</li>
                             </ul>
+
                         </div>
 
-<div class="capability">
+                        <!-- UNIT 10 -->
+
+                        <div class="capability">
+
+                            <h4>Evidence management</h4>
+
+                            <ul>
+                                <li>Organization-scoped evidence records.</li>
+                                <li>Incident-linked evidence collection.</li>
+                                <li>Original evidence byte preservation.</li>
+                                <li>Server-calculated SHA-256 digests.</li>
+                                <li>Evidence size validation.</li>
+                                <li>Evidence title and description metadata.</li>
+                                <li>Collector identity and collection timestamps.</li>
+                                <li>Persistent chain-of-custody records.</li>
+                                <li>Authenticated evidence retrieval.</li>
+                                <li>Server-side evidence integrity verification.</li>
+                                <li>Recorded verification custody events.</li>
+                                <li>Restricted evidence modification permissions.</li>
+                                <li>Raw evidence excluded from metadata responses.</li>
+                                <li>Connected graphical evidence workspace.</li>
+                                <li>
+                                    Synthetic evidence files limited
+                                    to 1 MiB.
+                                </li>
+                            </ul>
+
+                        </div>
+
+                        <!-- UNIT 11 -->
+
+                        <div class="capability">
+
+                            <h4>Incident response and remediation</h4>
+
+                            <ul>
+                                <li>Persistent manual response plans.</li>
+                                <li>Incident-linked response records.</li>
+                                <li>Organization-scoped response queues.</li>
+                                <li>Response action categorization.</li>
+                                <li>Target identification and analyst rationale.</li>
+                                <li>Controlled response lifecycle tracking.</li>
+                                <li>Recorded analyst decisions.</li>
+                                <li>Documentation of externally performed actions.</li>
+                                <li>Recorded manual verification results.</li>
+                                <li>Persistent response action history.</li>
+                                <li>Authenticated response API operations.</li>
+                                <li>Connected graphical response workspace.</li>
+                                <li>No automatic endpoint command execution.</li>
+                            </ul>
+
+                        </div>
+
+                        <div class="capability">
+
                             <h4>Engineering and validation</h4>
 
                             <ul>
-
-                                <li>
-                                    Automated regression testing
-                                </li>
-
-                                <li>
-                                    Feature branch development
-                                </li>
-
-                                <li>
-                                    Pull request review workflow
-                                </li>
-
-                                <li>
-                                    Technical architecture documentation
-                                </li>
-
-                                <li>
-                                    Threat modeling and risk documentation
-                                </li>
-
-                                <li>
-                                    Database permission validation
-                                </li>
-
-                                <li>
-                                    Live API integration demonstrations
-                                </li>
-
-                                <li>
-                                    Pre-migration database backup
-                                </li>
-
+                                <li>Automated regression testing.</li>
+                                <li>Feature branch development.</li>
+                                <li>Pull request review workflow.</li>
+                                <li>Technical architecture documentation.</li>
+                                <li>Threat modeling and risk documentation.</li>
+                                <li>Database permission validation.</li>
+                                <li>Live API integration demonstrations.</li>
+                                <li>Pre-migration database backups.</li>
+                                <li>Cross-milestone regression review.</li>
+                                <li>Source recovery and patch validation.</li>
+                                <li>Documented technical limitations.</li>
                             </ul>
 
                         </div>
@@ -1475,7 +1444,6 @@
 
                 </div>
 
-
                 <!-- SECURITY VALIDATION -->
 
                 <div class="subsection">
@@ -1483,104 +1451,74 @@
                     <h3>Security and engineering validation</h3>
 
                     <p>
-
                         Development includes automated tests
                         and live laboratory checks to evaluate
                         functional behavior and selected
                         security boundaries.
-
                     </p>
 
                     <div class="validation-row">
-
                         <span>Automated regression tests</span>
-
                         <span class="validation-result">
-                            293 passed
+                            346 passed
                         </span>
-
                     </div>
 
                     <div class="validation-row">
-
                         <span>Live telemetry API demonstration</span>
-
                         <span class="validation-result">
                             12/12 passed
                         </span>
-
                     </div>
 
                     <div class="validation-row">
-
                         <span>Database row isolation checks</span>
-
                         <span class="validation-result">
                             8/8 passed
                         </span>
-
                     </div>
 
                     <div class="validation-row">
-
                         <span>Unauthorized organization access</span>
-
                         <span class="validation-result">
                             Rejected
                         </span>
-
                     </div>
 
                     <div class="validation-row">
-
                         <span>Duplicate security events</span>
-
                         <span class="validation-result">
                             Rejected
                         </span>
-
                     </div>
 
                     <div class="validation-row">
-
                         <span>Logged-out session access</span>
-
                         <span class="validation-result">
                             Rejected
                         </span>
-
                     </div>
 
                     <div class="validation-row">
-
                         <span>Unverified session telemetry</span>
-
                         <span class="validation-result">
                             Hidden
                         </span>
-
                     </div>
 
                     <div class="validation-row">
-
                         <span>Application event UPDATE and DELETE</span>
-
                         <span class="validation-result">
                             Not granted
                         </span>
-
                     </div>
 
                     <div class="validation-row">
-
                         <span>Pre-migration backup archive</span>
-
                         <span class="validation-result">
                             Created
                         </span>
-
                     </div>
-
 
                     <div class="validation-row">
                         <span>Event normalization database checks</span>
@@ -1673,10 +1611,114 @@
                         </span>
                     </div>
 
+                    <!-- UNIT 10 VALIDATION -->
+
                     <div class="validation-row">
-                        <span>Database migration consistency</span>
+                        <span>Evidence API integration checks</span>
                         <span class="validation-result">
-                            0010 / Head
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Evidence collection and persistence</span>
+                        <span class="validation-result">
+                            Verified
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Server digest and original byte size</span>
+                        <span class="validation-result">
+                            Matched
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Evidence SHA-256 integrity check</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Evidence collection custody record</span>
+                        <span class="validation-result">
+                            Verified
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Evidence verification custody record</span>
+                        <span class="validation-result">
+                            Persisted
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Unauthorized evidence organization access</span>
+                        <span class="validation-result">
+                            Rejected
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Raw evidence in metadata responses</span>
+                        <span class="validation-result">
+                            Excluded
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Evidence and custody row-level security</span>
+                        <span class="validation-result">
+                            Enabled
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Evidence modification and deletion privileges</span>
+                        <span class="validation-result">
+                            Restricted
+                        </span>
+                    </div>
+
+                    <!-- UNIT 11 VALIDATION -->
+
+                    <div class="validation-row">
+                        <span>Response regression test suite</span>
+                        <span class="validation-result">
+                            Passed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Persistent response record retrieval</span>
+                        <span class="validation-result">
+                            Demonstrated
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Manual response verification state</span>
+                        <span class="validation-result">
+                            Demonstrated
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Graphical response workspace</span>
+                        <span class="validation-result">
+                            Operational
+                        </span>
+                    </div>
+
+                    <!-- ENGINEERING BASELINE -->
+
+                    <div class="validation-row">
+                        <span>Latest implemented database migration</span>
+                        <span class="validation-result">
+                            0012
                         </span>
                     </div>
 
@@ -1702,7 +1744,21 @@
                     </div>
 
                     <div class="validation-row">
-                        <span>Git working tree</span>
+                        <span>Latest milestone pull request</span>
+                        <span class="validation-result">
+                            #14 merged
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Lab account deactivation</span>
+                        <span class="validation-result">
+                            Confirmed
+                        </span>
+                    </div>
+
+                    <div class="validation-row">
+                        <span>Git working tree at cumulative review</span>
                         <span class="validation-result">
                             Clean
                         </span>
@@ -1710,17 +1766,16 @@
 
                     <p class="muted" style="margin-top: 20px;">
                         These results document specific
-                        development checks.
+                        development checks performed across
+                        the completed milestones.
 
                         They do not constitute an independent
                         security audit, penetration testing
-                        certification, or production security
-                        guarantee.
-
+                        certification, forensic certification,
+                        or production security guarantee.
                     </p>
 
                 </div>
-
 
                 <!-- DEVELOPMENT LIMITATIONS -->
 
@@ -1730,17 +1785,13 @@
 
                     <div class="limitations">
 
-                        <h4>
-                            Local development software
-                        </h4>
+                        <h4>Local development software</h4>
 
                         <p>
-
                             Nexus is an early-stage engineering
                             project and is not currently intended
                             for production deployment or
                             sensitive organizational data.
-
                         </p>
 
                         <ul>
@@ -1771,35 +1822,88 @@
                             </li>
 
                             <li>
-                                Native detection currently uses a limited
-                                collection of rules tested against
-                                synthetic laboratory data. Continuous
-                                production detection is not established.
+                                Native detection currently uses a
+                                limited collection of rules tested
+                                against synthetic laboratory data.
+                                Continuous production detection
+                                is not established.
                             </li>
 
                             <li>
-                                Incident management records investigation
-                                activity and lifecycle changes, but
-                                does not execute remediation. Evidence
-                                management and reporting remain planned.
+                                Incident management records
+                                investigation activity and
+                                lifecycle changes but does not
+                                execute remediation.
                             </li>
 
                             <li>
-                                Nexus Guardian and durable security
-                                auditing are not operational.
+                                Evidence collection is restricted
+                                to synthetic laboratory files
+                                with a maximum size of 1 MiB.
                             </li>
 
                             <li>
-                                Original-record preservation is implemented.
-                                Retention management, large-scale search,
-                                and independent evidence integrity
+                                Evidence integrity verification
+                                checks preserved bytes against
+                                stored SHA-256 digests. This does
+                                not independently establish
+                                authenticity, provenance, or
+                                legal chain-of-custody compliance.
+                            </li>
+
+                            <li>
+                                Evidence records are not stored
+                                in independently controlled
+                                immutable forensic storage.
+                            </li>
+
+                            <li>
+                                Response management records
+                                analyst decisions, externally
+                                performed actions, and manual
+                                verification results.
+                            </li>
+
+                            <li>
+                                Nexus does not execute endpoint
+                                commands, automatically contain
+                                systems, or independently verify
+                                external remediation.
+                            </li>
+
+                            <li>
+                                Independent response approval
+                                controls and production-grade
+                                separation of duties remain
+                                future requirements.
+                            </li>
+
+                            <li>
+                                Nexus Guardian and durable
+                                security auditing are not
+                                operational.
+                            </li>
+
+                            <li>
+                                Security reporting, external
+                                integrations, and automated
+                                response capabilities remain
+                                under development or planned.
+                            </li>
+
+                            <li>
+                                Original-record preservation
+                                is implemented. Retention
+                                management, large-scale search,
+                                and independent integrity
                                 verification remain future work.
                             </li>
 
                             <li>
-                                Database backup archives have been created
-                                and their archive contents inspected.
-                                A complete restoration exercise remains
+                                Database backup archives have
+                                been created and their archive
+                                contents inspected. A complete
+                                restoration exercise remains
                                 outstanding.
                             </li>
 
@@ -1811,15 +1915,22 @@
                             </li>
 
                             <li>
-                                Alert and incident history are
-                                restricted against application-level
-                                modification but are not independently
-                                tamper-evident.
+                                Alert, incident, evidence custody,
+                                and response history are not
+                                independently tamper-evident.
                             </li>
 
                             <li>
-                                Only synthetic laboratory security
-                                data is authorized for this environment.
+                                Development environment
+                                dependency deprecation and
+                                Qt font-directory warnings
+                                remain items for maintenance.
+                            </li>
+
+                            <li>
+                                Only synthetic laboratory
+                                security data is authorized
+                                for this environment.
                             </li>
 
                         </ul>
@@ -1828,7 +1939,6 @@
 
                 </div>
 
-
                 <!-- DEVELOPMENT ROADMAP -->
 
                 <div class="subsection">
@@ -1836,209 +1946,159 @@
                     <h3>Development roadmap</h3>
 
                     <p class="muted">
-
                         Development proceeds through defined
                         implementation milestones.
 
                         Completion refers to the current
-                        laboratory scope, not production readiness.
-
+                        laboratory scope, not production
+                        readiness.
                     </p>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 0 &mdash; Planning and laboratory setup
                         </span>
-
                         <span class="roadmap-status complete">
                             Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 1 &mdash; Application foundation
                         </span>
-
                         <span class="roadmap-status complete">
                             Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 2 &mdash; Backend and database
                         </span>
-
                         <span class="roadmap-status complete">
                             Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 3 &mdash; Identity and authentication
                         </span>
-
                         <span class="roadmap-status complete">
                             Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 4 &mdash; Desktop workspace foundation
                         </span>
-
                         <span class="roadmap-status complete">
                             Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 5 &mdash; Security telemetry ingestion
                         </span>
-
                         <span class="roadmap-status complete">
                             Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 6 &mdash; Event normalization and storage
                         </span>
-
                         <span class="roadmap-status complete">
                             Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 7 &mdash; Detection engine
                         </span>
-
                         <span class="roadmap-status complete">
                             Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 8 &mdash; Security alert management
                         </span>
-
                         <span class="roadmap-status complete">
                             Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 9 &mdash; Incident management
                         </span>
-
                         <span class="roadmap-status complete">
                             Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 10 &mdash; Evidence management
                         </span>
-
-                        <span class="roadmap-status next">
-                            Next
+                        <span class="roadmap-status complete">
+                            Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 11 &mdash; Incident response
                         </span>
-
-                        <span class="roadmap-status planned">
-                            Planned
+                        <span class="roadmap-status complete">
+                            Complete
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 12 &mdash; Nexus Guardian
                         </span>
-
-                        <span class="roadmap-status planned">
-                            Planned
+                        <span class="roadmap-status next">
+                            Next
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 13 &mdash; External integrations
                         </span>
-
                         <span class="roadmap-status planned">
                             Planned
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 14 &mdash; Security hardening
                         </span>
-
                         <span class="roadmap-status planned">
                             Planned
                         </span>
-
                     </div>
 
                     <div class="roadmap-item">
-
                         <span class="roadmap-name">
                             Unit 15 &mdash; Deployment engineering
                         </span>
-
                         <span class="roadmap-status planned">
                             Planned
                         </span>
-
                     </div>
 
                 </div>
-
 
                 <!-- PROJECT AVAILABILITY -->
 
@@ -2047,7 +2107,6 @@
                     <h3>Project availability</h3>
 
                     <p>
-
                         Nexus is currently maintained in a
                         private source repository while its
                         architecture and security foundations
@@ -2055,14 +2114,11 @@
 
                         Public development summaries are
                         documented through this portfolio.
-
                     </p>
 
                     <p class="muted">
-
                         There is no announced production
                         release date.
-
                     </p>
 
                 </div>
@@ -2070,7 +2126,6 @@
             </article>
 
         </section>
-
 
         <!-- DEVELOPMENT JOURNAL -->
 
@@ -2083,17 +2138,221 @@
             <h2>Development journal</h2>
 
             <p class="muted">
-
                 A chronological record of implementation
                 milestones, engineering decisions, technical
                 challenges, and validation results.
 
                 The newest entries appear first.
-
             </p>
 
+            <!-- UNIT 11 -->
 
+            <article class="journal-entry">
 
+                <time class="journal-date" datetime="2026-12-01">
+                    December 1, 2026 / Afternoon
+                </time>
+
+                <h3>
+                    Unit 11 &mdash; Response and remediation management
+                </h3>
+
+                <p>
+                    Extended Nexus beyond incident
+                    investigation and evidence preservation
+                    by implementing a persistent human-led
+                    response and remediation tracking
+                    subsystem.
+                </p>
+
+                <p>
+                    The objective of this milestone was to
+                    establish an accountable workflow for
+                    recording analyst decisions, proposed
+                    response actions, externally performed
+                    remediation, and manual verification.
+                </p>
+
+                <ul>
+                    <li>Created database migration 0012.</li>
+                    <li>Implemented response management domain rules.</li>
+                    <li>Created organization-scoped response storage.</li>
+                    <li>Associated response plans with incidents.</li>
+                    <li>Added response action categories and targets.</li>
+                    <li>Implemented analyst rationale documentation.</li>
+                    <li>Implemented controlled response lifecycle tracking.</li>
+                    <li>Added persistent response history.</li>
+                    <li>Implemented authenticated response API operations.</li>
+                    <li>Created response integration and database check utilities.</li>
+                    <li>Connected the native graphical response workspace.</li>
+                    <li>Demonstrated retrieval of a verified synthetic response plan.</li>
+                    <li>Added twenty automated regression tests.</li>
+                    <li>Created technical development documentation.</li>
+                </ul>
+
+                <p style="margin-top: 20px;">
+                    The graphical response workspace
+                    successfully retrieved a persistent
+                    synthetic containment plan associated
+                    with the laboratory incident.
+
+                    The response record displayed a verified
+                    lifecycle state and associated response
+                    history.
+                </p>
+
+                <p>
+                    Verification in this development
+                    subsystem represents analyst-recorded
+                    confirmation. Nexus does not independently
+                    establish that an external remediation
+                    action was successful.
+                </p>
+
+                <p>
+                    The completed milestone changed thirteen
+                    files and introduced 878 lines of
+                    additions. The automated regression
+                    suite increased from 326 to 346
+                    passing tests.
+                </p>
+
+                <p>
+                    Unit 11 was successfully integrated
+                    into the main development branch
+                    through pull request #14.
+
+                    The post-merge regression suite passed,
+                    and the disposable laboratory account
+                    was deactivated.
+                </p>
+
+                <p>
+                    Independent response approval,
+                    externally protected audit records,
+                    endpoint execution controls, and
+                    production-grade deployment security
+                    remain future requirements.
+                </p>
+
+                <p>
+                    <strong>Next milestone:</strong>
+                    Unit 12 &mdash; Nexus Guardian.
+                </p>
+
+            </article>
+
+            <!-- UNIT 10 -->
+
+            <article class="journal-entry">
+
+                <time class="journal-date" datetime="2026-11-30">
+                    November 30, 2026 / Evening
+                </time>
+
+                <h3>
+                    Unit 10 &mdash; Evidence management and integrity verification
+                </h3>
+
+                <p>
+                    Implemented an evidence management
+                    subsystem designed to preserve
+                    synthetic investigation artifacts
+                    and maintain associated collection
+                    and verification custody records.
+                </p>
+
+                <p>
+                    This milestone connects preserved
+                    evidence to persistent incident
+                    investigations and introduces
+                    server-side cryptographic integrity
+                    verification using SHA-256.
+                </p>
+
+                <ul>
+                    <li>Created database migration 0011.</li>
+                    <li>Implemented evidence collection domain rules.</li>
+                    <li>Created organization-scoped evidence storage.</li>
+                    <li>Created persistent evidence custody records.</li>
+                    <li>Implemented incident-to-evidence associations.</li>
+                    <li>Preserved original evidence bytes.</li>
+                    <li>Implemented server-calculated SHA-256 digests.</li>
+                    <li>Added evidence size validation and collection metadata.</li>
+                    <li>Implemented authenticated evidence API operations.</li>
+                    <li>Excluded original evidence bytes from metadata responses.</li>
+                    <li>Implemented evidence integrity verification.</li>
+                    <li>Recorded collection and verification custody events.</li>
+                    <li>Restricted evidence modification and deletion privileges.</li>
+                    <li>Connected the graphical evidence workspace.</li>
+                    <li>Added thirty-three automated regression tests.</li>
+                </ul>
+
+                <p style="margin-top: 20px;">
+                    During implementation, a source patch
+                    encountered conflicts with existing
+                    evidence module files.
+
+                    The affected source files were backed
+                    up before the recovery procedure
+                    reconciled the implementation.
+                </p>
+
+                <p>
+                    Following recovery, the evidence
+                    API router loaded successfully and
+                    the full automated regression suite
+                    passed.
+                </p>
+
+                <p>
+                    Live integration testing verified
+                    authenticated evidence collection,
+                    incident association, evidence
+                    persistence, digest and size
+                    consistency, custody record retrieval,
+                    integrity verification, unauthorized
+                    organization rejection, and
+                    server-side logout.
+                </p>
+
+                <p>
+                    The graphical evidence workspace
+                    successfully displayed two persistent
+                    synthetic evidence records, including
+                    collection metadata, stored SHA-256
+                    digests, custody history, and integrity
+                    verification controls.
+                </p>
+
+                <p>
+                    The completed milestone changed
+                    thirteen files, introducing 1,235
+                    lines of additions and one deletion.
+
+                    The automated regression suite
+                    increased from 293 to 326 passing tests.
+                </p>
+
+                <p>
+                    Unit 10 was integrated into the main
+                    development branch. Post-merge
+                    regression testing passed and the
+                    laboratory test account was deactivated.
+                </p>
+
+                <p>
+                    Evidence collection remains limited
+                    to synthetic files of no more than
+                    1 MiB. Stored digests do not constitute
+                    independent forensic certification,
+                    and externally protected evidence
+                    custody remains future work.
+                </p>
+
+            </article>
+
+            <!-- CUMULATIVE ENGINEERING REVIEW -->
 
             <article class="journal-entry">
 
@@ -2101,7 +2360,9 @@
                     November 29, 2026 / Night
                 </time>
 
-                <h3>Units 1-9 &mdash; Cumulative engineering review</h3>
+                <h3>
+                    Units 1-9 &mdash; Cumulative engineering review
+                </h3>
 
                 <p>
                     Conducted a cumulative regression and security
@@ -2139,12 +2400,14 @@
                     Outstanding validation includes a complete database
                     restoration exercise, dependency vulnerability
                     auditing, and broader independent security testing.
+
                     The passing checks do not establish production
                     readiness.
                 </p>
 
             </article>
 
+            <!-- UNIT 9 -->
 
             <article class="journal-entry">
 
@@ -2185,6 +2448,7 @@
                     Database validation confirmed organization-scoped
                     incident records, preserved history, restricted
                     deletion, and transaction context cleanup.
+
                     The automated test suite reached 293 passing tests.
                 </p>
 
@@ -2196,6 +2460,7 @@
 
             </article>
 
+            <!-- UNIT 8 -->
 
             <article class="journal-entry">
 
@@ -2235,12 +2500,14 @@
                 <p>
                     The laboratory demonstration displayed 25 alerts,
                     including 24 active alerts and one resolved alert.
+
                     Automated regression testing reached 258 passing
                     tests.
                 </p>
 
             </article>
 
+            <!-- UNIT 7 -->
 
             <article class="journal-entry">
 
@@ -2283,6 +2550,7 @@
 
             </article>
 
+            <!-- UNIT 6 -->
 
             <article class="journal-entry">
 
@@ -2290,7 +2558,9 @@
                     November 29, 2026
                 </time>
 
-                <h3>Unit 6 &mdash; Event normalization and storage</h3>
+                <h3>
+                    Unit 6 &mdash; Event normalization and storage
+                </h3>
 
                 <p>
                     Extended the original telemetry subsystem with
@@ -2324,17 +2594,11 @@
 
             </article>
 
-
-            <!-- HISTORICAL: UNIT 5 -->
-
-
+            <!-- UNIT 5 -->
 
             <article class="journal-entry">
 
-                <time
-                    class="journal-date"
-                    datetime="2026-11-28"
-                >
+                <time class="journal-date" datetime="2026-11-28">
                     November 28, 2026 / Evening
                 </time>
 
@@ -2344,7 +2608,6 @@
                 </h3>
 
                 <p>
-
                     Implemented the first operational security
                     event pipeline in Nexus.
 
@@ -2352,100 +2615,71 @@
                     events through authenticated,
                     organization-scoped API operations and
                     stores them in PostgreSQL.
-
                 </p>
 
                 <ul>
-
-                    <li>
-                        Defined a structured security event contract.
-                    </li>
-
-                    <li>
-                        Added strict input and timestamp validation.
-                    </li>
-
-                    <li>
-                        Created database migration 0006.
-                    </li>
-
-                    <li>
-                        Created a pre-migration database backup.
-                    </li>
-
+                    <li>Defined a structured security event contract.</li>
+                    <li>Added strict input and timestamp validation.</li>
+                    <li>Created database migration 0006.</li>
+                    <li>Created a pre-migration database backup.</li>
                     <li>
                         Implemented forced row-level security
                         for the security event table.
                     </li>
-
                     <li>
                         Validated organization-scoped database
                         access through eight live isolation checks.
                     </li>
-
                     <li>
                         Implemented event persistence and
                         duplicate rejection.
                     </li>
-
                     <li>
                         Added authenticated submission, retrieval,
                         and event count API operations.
                     </li>
-
                     <li>
                         Connected the graphical event explorer
                         to the backend.
                     </li>
-
                     <li>
                         Implemented loaded-record searching,
                         severity filtering, and event inspection.
                     </li>
-
                     <li>
                         Connected the overview dashboard to
                         persistent security event counts.
                     </li>
-
                     <li>
                         Validated telemetry hiding during
                         session verification failure.
                     </li>
-
                 </ul>
 
                 <p style="margin-top: 20px;">
-
                     All twelve live telemetry API checks passed.
+
                     The automated test suite increased to 138
                     passing tests.
 
                     Unit 5 was integrated into the main
                     development branch through pull request #8.
-
                 </p>
 
                 <p>
-
                     This milestone establishes an operational
                     data path from security event submission
                     through authenticated storage and graphical
                     inspection.
-
                 </p>
 
             </article>
-
 
             <!-- ENVIRONMENT TROUBLESHOOTING -->
 
             <article class="journal-entry">
 
-                <time
-                    class="journal-date"
-                    datetime="2026-11-28"
-                >
+                <time class="journal-date" datetime="2026-11-28">
                     November 28, 2026 / Evening
                 </time>
 
@@ -2454,18 +2688,15 @@
                 </h3>
 
                 <p>
-
                     Investigated a Windows Application Control
                     compatibility issue affecting SQLAlchemy's
                     compiled Python extensions.
 
                     The failure prevented multiple test
                     modules from loading.
-
                 </p>
 
                 <p>
-
                     Rebuilt SQLAlchemy using its pure-Python
                     implementation without disabling Windows
                     Application Control.
@@ -2474,29 +2705,22 @@
                     succeeded, and the full 88-test baseline
                     was restored before telemetry development
                     continued.
-
                 </p>
 
                 <p>
-
                     This troubleshooting process reinforced
                     the importance of distinguishing application
                     defects from development environment and
                     dependency failures.
-
                 </p>
 
             </article>
-
 
             <!-- UNIT 4 EXPANSION -->
 
             <article class="journal-entry">
 
-                <time
-                    class="journal-date"
-                    datetime="2026-11-28"
-                >
+                <time class="journal-date" datetime="2026-11-28">
                     November 28, 2026 / Afternoon
                 </time>
 
@@ -2505,18 +2729,15 @@
                 </h3>
 
                 <p>
-
                     Refined the native desktop application's
                     visual design and expanded its workspace
                     architecture.
 
                     The interface now provides thirteen
                     navigable workspaces.
-
                 </p>
 
                 <ul>
-
                     <li>Security overview</li>
                     <li>Alerts</li>
                     <li>Incidents</li>
@@ -2530,20 +2751,16 @@
                     <li>Nexus Guardian</li>
                     <li>Security integrations</li>
                     <li>Security audit</li>
-
                 </ul>
 
                 <p style="margin-top: 20px;">
-
                     Implemented reusable metric cards,
                     workspace tables, search and filter
                     layouts, planned administrative controls,
                     and investigation detail panels.
-
                 </p>
 
                 <p>
-
                     Unimplemented functionality remains
                     explicitly labeled, with administrative
                     actions disabled and no fabricated
@@ -2553,11 +2770,9 @@
                     increased the automated test suite
                     to 88 passing tests and was integrated
                     through pull requests #6 and #7.
-
                 </p>
 
             </article>
-
 
             <!-- HISTORICAL JOURNAL -->
 
@@ -2568,13 +2783,9 @@
                     November 25&ndash;27, 2026
                 </summary>
 
-
                 <article class="archive-entry">
 
-                    <time
-                        class="journal-date"
-                        datetime="2026-11-27"
-                    >
+                    <time class="journal-date" datetime="2026-11-27">
                         November 27, 2026
                     </time>
 
@@ -2583,7 +2794,6 @@
                     </h3>
 
                     <p>
-
                         Introduced the first graphical
                         Nexus desktop application using
                         PySide6 and Qt Widgets.
@@ -2592,29 +2802,22 @@
                         authenticated navigation, session
                         expiration, logout, and live backend
                         and database status.
-
                     </p>
 
                     <p>
-
                         The initial graphical foundation
                         introduced nine navigation pages
                         and increased the automated test
                         suite to 80 passing tests.
 
                         Integrated through pull request #5.
-
                     </p>
 
                 </article>
 
-
                 <article class="archive-entry">
 
-                    <time
-                        class="journal-date"
-                        datetime="2026-11-27"
-                    >
+                    <time class="journal-date" datetime="2026-11-27">
                         November 27, 2026
                     </time>
 
@@ -2623,36 +2826,28 @@
                     </h3>
 
                     <p>
-
                         Implemented username and password
                         authentication, random bearer tokens,
                         server-side token hashing, session
                         expiration, logout, account version
                         checks, and organization-scoped
                         administrator authorization.
-
                     </p>
 
                     <p>
-
                         Added automated identity security tests
                         and validated the authentication
                         lifecycle against the local backend.
 
                         The automated test suite reached
                         62 passing tests.
-
                     </p>
 
                 </article>
 
-
                 <article class="archive-entry">
 
-                    <time
-                        class="journal-date"
-                        datetime="2026-11-27"
-                    >
+                    <time class="journal-date" datetime="2026-11-27">
                         November 27, 2026
                     </time>
 
@@ -2661,7 +2856,6 @@
                     </h3>
 
                     <p>
-
                         Introduced persistent user identities
                         and organization membership records.
 
@@ -2670,26 +2864,19 @@
                         inactive-by-default account creation,
                         and administrative activation and
                         deactivation.
-
                     </p>
 
                     <p>
-
                         Separated database account
                         responsibilities and restricted
                         access to sensitive identity fields.
-
                     </p>
 
                 </article>
 
-
                 <article class="archive-entry">
 
-                    <time
-                        class="journal-date"
-                        datetime="2026-11-27"
-                    >
+                    <time class="journal-date" datetime="2026-11-27">
                         November 27, 2026
                     </time>
 
@@ -2698,7 +2885,6 @@
                     </h3>
 
                     <p>
-
                         Integrated PostgreSQL, SQLAlchemy,
                         and Alembic.
 
@@ -2706,18 +2892,13 @@
                         records, database migrations,
                         restricted application permissions,
                         and database-aware readiness checks.
-
                     </p>
 
                 </article>
 
-
                 <article class="archive-entry">
 
-                    <time
-                        class="journal-date"
-                        datetime="2026-11-27"
-                    >
+                    <time class="journal-date" datetime="2026-11-27">
                         November 27, 2026
                     </time>
 
@@ -2726,33 +2907,25 @@
                     </h3>
 
                     <p>
-
                         Implemented the initial FastAPI
                         backend with health monitoring,
                         application metadata, configurable
                         startup, and local client-server
                         communication.
-
                     </p>
 
                     <p>
-
                         Established a loopback-only
                         development boundary before
                         introducing authentication and
                         persistent security data.
-
                     </p>
 
                 </article>
 
-
                 <article class="archive-entry">
 
-                    <time
-                        class="journal-date"
-                        datetime="2026-11-26"
-                    >
+                    <time class="journal-date" datetime="2026-11-26">
                         November 26, 2026
                     </time>
 
@@ -2761,24 +2934,18 @@
                     </h3>
 
                     <p>
-
                         Established the initial Python
                         application structure, command
                         interface, application metadata,
                         configuration management, logging,
                         and automated testing foundation.
-
                     </p>
 
                 </article>
 
-
                 <article class="archive-entry">
 
-                    <time
-                        class="journal-date"
-                        datetime="2026-11-25"
-                    >
+                    <time class="journal-date" datetime="2026-11-25">
                         November 25, 2026
                     </time>
 
@@ -2787,22 +2954,18 @@
                     </h3>
 
                     <p>
-
                         Established the Nexus project scope,
                         development objectives, engineering
                         requirements, security architecture,
                         threat model, and risk management
                         approach.
-
                     </p>
 
                     <p>
-
                         Created ten initial planning
                         documents and established a
                         private version-controlled
                         development environment.
-
                     </p>
 
                 </article>
@@ -2810,19 +2973,17 @@
             </details>
 
             <p class="muted">
-
                 Development history reflects individual
                 learning and engineering milestones.
+
                 Earlier application designs and source
                 revisions remain part of the repository's
                 version history.
-
             </p>
 
         </section>
 
     </main>
-
 
     <!-- FOOTER -->
 
